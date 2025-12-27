@@ -1,11 +1,11 @@
 # Mini Strategy Duel (Legacy Project) 🧩
 
-Casual mini-strategy game for **two players** or against a **bot**, where you spawn units and battle to outsmart your opponent.
+Casual mini-strategy game for **two players** or against a **bot**, where you spawn units and battle to outsmart your opponent, project originally created for **Yandex Games**.
 
 ### About the Project:
 * **Engine:** Unity  
 * **Language:** C#  
-* **Platform:** WebGL / PC  
+* **Platform:** WebGL (Yandex Games)
 
 ## 📸 Screenshots
 ![Gameplay Screenshot](media/screenshot1.png)
@@ -32,6 +32,6 @@ No active development — kept for documentation and personal growth tracking.
 **NuerisCore**  
 Physics • AI • GameDev  
 
-Game: [[YGames](https://yandex.ru/games/app/372838?draft=true&lang=ru)]  
+Game: [[YGames](https://yandex.ru/games/app/383311?draft=true&lang=ru)]  
 YouTube: [[MyYouTube Channel](https://youtube.com/channel/UC9tkLMP-mpi883nc5ktMYNg)]  
 Telegram: [[MyTelegram](https://t.me/fomooe)]
